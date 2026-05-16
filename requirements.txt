@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+mlflow
+joblib
+imbalanced-learn
+scikit-optimize
+streamlit
